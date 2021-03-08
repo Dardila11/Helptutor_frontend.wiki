@@ -14,7 +14,7 @@ Esta wiki tiene como objetivo compartir todo lo relacionado al proyecto
 * User Story Mapping
 * Sprint Backlog
 * Product Backlog
-* Historias de usuario - Wireframes
+* [Historias de usuario - Wireframes](https://github.com/Dardila11/proyectoWikiSample/wiki/Historias-de-Usuario)
 
 
 ## Documentos de cada entrega
