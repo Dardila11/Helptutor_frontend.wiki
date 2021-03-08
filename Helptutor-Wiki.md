@@ -5,11 +5,7 @@ Esta wiki tiene como objetivo compartir todo lo relacionado al proyecto
 ## Tabla de Contenidos
 
 * Idea de proyecto
-* Analisis y diseño
-  * Arquitectura
-  * Cliente-Servidor
-  * Despliegue
-  * MVC
+* [Diagramas](https://github.com/Dardila11/Helptutor_frontend/wiki/Diagramas)
 * [BPMN - Business Process Model and Notation](https://github.com/Dardila11/Helptutor_frontend/wiki/BPMN)
 * User Story Mapping
 * Sprint Backlog
