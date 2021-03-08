@@ -10,7 +10,7 @@ Esta wiki tiene como objetivo compartir todo lo relacionado al proyecto
   * Cliente-Servidor
   * Despliegue
   * MVC
-* BPMN
+* πBPMN - Business Process Model and Notation](https://github.com/Dardila11/Helptutor_frontend/wiki/BPMN)
 * User Story Mapping
 * Sprint Backlog
 * Product Backlog
