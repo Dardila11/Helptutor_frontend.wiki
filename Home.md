@@ -22,7 +22,7 @@ Esta wiki tiene como objetivo compartir todo lo relacionado al proyecto
 | Tomas Escobar        | Diseñador - Desarrollador backend  | [Curso de Django](https://platzi.com/clases/django)|
 | Juan David Gutiérrez | Documentador - Analista de Calidad | [Técnicas de desarrollo web con HTML5 y CSS3](https://www.domestika.org/es/courses/99-tecnicas-de-desarrollo-web-con-html5-y-css3) |
 | Julieth Hurtado | Arquitecta de Software - Analista de Calidad | [Curso gratis de React](https://codigofacilito.com/cursos/curso-gratis-de-react) |
-| Brayan Perez | Analista de Calidad | [ReactJs guia desde cero](https://www.udemy.com/course/reactjs-guia-desde-0) |
+| Brayan Perez | Analista de Calidad - Tester | [ReactJs guia desde cero](https://www.udemy.com/course/reactjs-guia-desde-0) |
 
 
 
