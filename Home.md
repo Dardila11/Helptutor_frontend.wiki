@@ -1,10 +1,11 @@
-Bienvenido a la Wiki de Helptutor!
+# Bienvenido a la Wiki de Helptutor!
 
-Esta wiki tiene como objetivo compartir todo lo relacionado al proyecto
+## Idea de proyecto
+La idea del proyecto se basa en desarrollar una plataforma web que sirva de centro de encuentro y comunicaciones, entre tutores y estudiantes. Esta plataforma deberá permitir a las partes interesadas adquirir servicios y responder a inquietudes mediante tutorías, por parte de estudiantes y tutores respectivamente. Esta herramienta busca apoyar a la comunidad universitaria en su desarrollo profesional brindando la posibilidad de obtener un ingreso económico mediante tutorías y a su vez adquiriendo asesoría de personas hábiles en determinados temas.
+
 
 ## Tabla de Contenidos
 
-* Idea de proyecto
 * [Diagramas](https://github.com/Dardila11/Helptutor_frontend/wiki/Diagramas)
 * [BPMN - Business Process Model and Notation](https://github.com/Dardila11/Helptutor_frontend/wiki/BPMN)
 * [User Story Mapping](https://github.com/Dardila11/Helptutor_frontend/wiki/User-Story-Mapping)
@@ -31,7 +32,8 @@ Esta wiki tiene como objetivo compartir todo lo relacionado al proyecto
 
 | Entrega 1 | Entrega 2 | Entrega 3 | 
 |-----------|-----------|-----------|
-| Doc       | Doc       | Doc       |
+| [Documento](https://docs.google.com/document/d/1A6bVYV0tMdWN_uEKZoOp5uTmJnMckteE_8TedA2cjP4/edit#)       | Doc       | Doc       |
+| [Presentación](https://docs.google.com/presentation/d/1V1FLDskTXQqg41onfm_oXbfPA7qTtaTP7QI-YmqwC8g/edit#slide=id.gc5ede18b49_4_1)          |           |           |
 
 ## Repositorios del Proyecto
 
