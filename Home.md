@@ -33,7 +33,7 @@ La idea del proyecto se basa en desarrollar una plataforma web que sirva de cent
 | Entrega 1 | Entrega 2 | Entrega 3 | 
 |-----------|-----------|-----------|
 | [Documento](https://docs.google.com/document/d/1A6bVYV0tMdWN_uEKZoOp5uTmJnMckteE_8TedA2cjP4/edit#)       | Doc       | Doc       |
-| [Presentación](https://docs.google.com/presentation/d/1V1FLDskTXQqg41onfm_oXbfPA7qTtaTP7QI-YmqwC8g/edit#slide=id.gc5ede18b49_4_1)          |           |           |
+| [Presentación](https://drive.google.com/file/d/1VuUlC3LsLsBoRvShQrq0PsQEPBAhKOb3/view?usp=sharing)          |           |           |
 
 ## Repositorios del Proyecto
 
