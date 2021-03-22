@@ -39,7 +39,7 @@ La idea del proyecto se basa en desarrollar una plataforma web que sirva de cent
 
 | Frontend | Backend  | 
 |-----------|---------|
-| [Helptutor_frontend](https://github.com/Dardila11/Helptutor_frontend) | Helptutor_backend| 
+| [Helptutor_frontend](https://github.com/Dardila11/Helptutor_frontend) | [Helptutor_backend](https://github.com/kabutoblanco/helptutor_backend)| 
 
 
 
