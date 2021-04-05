@@ -1,4 +1,4 @@
-> > > ## Equipo de trabajo
+## Equipo de trabajo
 
 | Nombre | Andy Alexander Villaquiran Ante |
 |-----------|---------------------------------|
