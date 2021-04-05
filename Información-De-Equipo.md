@@ -1,7 +1,7 @@
 ## Equipo de trabajo
-|  s l | |
-|-----------|---------------------------------|
+
 | __Nombre__ | Daniel Enrique Ardila Gutiérrez |
+|-----------|---------------------------------|
 | __Rol__ | Desarrollador Frontend |
 | __Cursos de apoyo__ | React: De cero a experto ( Hooks y MERN ) |
 
