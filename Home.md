@@ -19,11 +19,11 @@ Para apoyar a la arquitectura principal se listan algunas:
  * Arquitectura modular
 
 Teniendo en cuenta la arquitectura mencionada, se eligieron las siguientes tecnologías para el desarrollo del proyecto:
- - [] React JS - Frontend
- - []Express JS - Servidor Backend
- - []Django - Servidor Backend
- - []MySQL - Servidor Base de Datos
- - []Git - GitHub - Repositorio
+ - __React JS__ - Frontend
+ - __Express JS__ - Servidor Backend
+ - __Django__ - Servidor Backend
+ - __MySQL__ - Servidor Base de Datos
+ - Git - GitHub - Repositorio
 
 
 
