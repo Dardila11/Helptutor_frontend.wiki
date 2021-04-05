@@ -1,5 +1,19 @@
 ## Equipo de trabajo
 
+| __Nombre__ | Daniel Enrique Ardila Gutiérrez |
+| __Rol__ | Desarrollador Frontend |
+| __Cursos de apoyo__ | React: De cero a experto ( Hooks y MERN ) |
+
+
+
+Contacto
++57 310 409 84 66
+Correo institucional
+dardila@unicauca.edu.co
+
+
+
+
 | Nombres              | Rol                                | Curso de Apoyo                              | 
 |----------------------|------------------------------------|---------------------------------------------|
 | Andy Villaquiran | Diseñador - Desarrollador Frontend | [Aprende React + Firebase 2021](https://www.udemy.com/course/aprende-react-firebase-2021-actualizado/) |
