@@ -1,4 +1,5 @@
 ## Equipo de trabajo
+|  s | l |
 |------------|---------------------------------|
 | __Nombre__ | Daniel Enrique Ardila Gutiérrez |
 | __Rol__ | Desarrollador Frontend |
