@@ -2,7 +2,6 @@
 
 En esta sección se encuentran los enlaces donde se pueden observar la información correspondiente a la redacción de las historias épicas con sus respectivas historias de usuario, además de la separación realizada de las historias de usuario para cada uno de los sprint que se van a llevar a cabo durante la implementación del proyecto:
 
-***
 Junto a cada Historia de usuario se encuentra su respectivo:
 Wireframe, Especificación técnica, Control de calidad I.N.V.E.S.T y S.M.A.R.T
 
@@ -17,3 +16,8 @@ En este ítem se encuentran detalladas las Historias de usuario que se van abord
 
 En este ítem se encuentran detalladas las Historias de usuario que se van abordar durante el desarrollo del **Sprint 3**
 * [Sprint 3](https://docs.google.com/spreadsheets/d/1TfsIMi-yWLLz6K7UKQZFPUSvOw9Jwjjv/edit#gid=160031447)
+
+***
+___NOTA:___ 
+
+Las Historias de usuario correspondientes al Sprint 1, Sprint 2, Sprint 3 se van a ir modificando con respecto van transcurriendo los Sprints planeados.
