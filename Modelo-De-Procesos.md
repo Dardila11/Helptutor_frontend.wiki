@@ -2,9 +2,14 @@ En esta sección se encuentran detallados los diferentes flujos de trabajo que s
 
 En esta imagen se puede observar el proceso de seleccionar tutor:  [Modelo de proceso - Seleccionar Tutor](https://drive.google.com/file/d/1lol2N9tQprNG7bgr-AyjfDpJi3Y3e8n5/view)
 
-En esta imagen se puede observar el proceso de registrar usuario:  [Modelo de proceso - Seleccionar Tutor](https://drive.google.com/file/d/1vkBiYI-Q4Y1HbDlxAaxht7zcTl3-Aptg/view)
+En esta imagen se puede observar el proceso de registrar usuario:  [Modelo de proceso - Registrar Ususario](https://drive.google.com/file/d/1vkBiYI-Q4Y1HbDlxAaxht7zcTl3-Aptg/view)
 
-En esta imagen se puede observar el proceso de publicar oferta tutor:  [Modelo de proceso - Seleccionar Tutor](https://drive.google.com/file/d/1rti-k_oxpi8spWtRdb6BHFxmk-ECxQZT/view)
+En esta imagen se puede observar el proceso de publicar oferta tutor:  [Modelo de proceso - Publicar Oferta Tutor](https://drive.google.com/file/d/1rti-k_oxpi8spWtRdb6BHFxmk-ECxQZT/view)
+
+En esta imagen se puede observar el proceso de publicar asesoría estudiante:  [Modelo de proceso - Publicar Oferta Tutor](https://drive.google.com/file/d/1gH4Ezs9w4A_tXvLgVOg_nXQyMrCI_8xK/view)
+
+En esta imagen se puede observar el proceso de aceptar solicitud de asesoría:  [Modelo de proceso - Publicar Oferta Tutor](https://drive.google.com/file/d/1IR_Ls4I0xnKFPSalYoiXzfFZpuXz5z2_/view)
+
 
 
 
