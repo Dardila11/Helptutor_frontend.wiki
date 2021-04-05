@@ -6,9 +6,9 @@ En esta imagen se puede observar el proceso de registrar usuario:  [Modelo de pr
 
 En esta imagen se puede observar el proceso de publicar oferta tutor:  [Modelo de proceso - Publicar Oferta Tutor](https://drive.google.com/file/d/1rti-k_oxpi8spWtRdb6BHFxmk-ECxQZT/view)
 
-En esta imagen se puede observar el proceso de publicar asesoría estudiante:  [Modelo de proceso - Publicar Oferta Tutor](https://drive.google.com/file/d/1gH4Ezs9w4A_tXvLgVOg_nXQyMrCI_8xK/view)
+En esta imagen se puede observar el proceso de publicar asesoría estudiante:  [Modelo de proceso - Publicar Asesoría Estudiante](https://drive.google.com/file/d/1gH4Ezs9w4A_tXvLgVOg_nXQyMrCI_8xK/view)
 
-En esta imagen se puede observar el proceso de aceptar solicitud de asesoría:  [Modelo de proceso - Publicar Oferta Tutor](https://drive.google.com/file/d/1IR_Ls4I0xnKFPSalYoiXzfFZpuXz5z2_/view)
+En esta imagen se puede observar el proceso de aceptar solicitud de asesoría:  [Modelo de proceso - Aceptar Solicitud Asesoría](https://drive.google.com/file/d/1IR_Ls4I0xnKFPSalYoiXzfFZpuXz5z2_/view)
 
 
 
