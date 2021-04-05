@@ -14,9 +14,9 @@ Este proyecto se realiza por el interés de desarrollar una aplicación web en l
 
 Basados en las necesidades y recursos disponibles, la arquitectura principal será la monolítica, esta permite agrupar los servicios en un solo programa en ejecución, brindando así la posibilidad de contar con pocos servidores.
 Para apoyar a la arquitectura principal se listan algunas:
-Modelo vista controlador
-Arquitectura de 3 capas
-Arquitectura modular
+ * Modelo vista controlador
+ * Arquitectura de 3 capas
+ * Arquitectura modular
 
 
 
