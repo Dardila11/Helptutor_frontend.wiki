@@ -1,7 +1,7 @@
 # Bienvenido a la Wiki de Helptutor!
 
 ## Idea de proyecto
-INTRODUCCIÓN
+
 El presente proyecto aborda el tema de la educación virtual, que se puede definir como el desarrollo de programas de formación que tienen como escenario de enseñanza y aprendizaje el ciberespacio, es decir,no es necesario un encuentro cara a cara entre el tutor y el alumno para lograr establecer una relación interpersonal de carácter educativo, este tipo de educación busca propiciar espacios de formación, apoyándose en las Tecnologías de la Información y Comunicación (TIC) para instaurar una nueva forma de enseñar y aprender.
 La característica principal de este tipo de educación es una modalidad de la educación a distancia que implica una visión más amplia de las exigencias del entorno económico, social y político, así como de las relaciones pedagógicas y de las TIC.
 
