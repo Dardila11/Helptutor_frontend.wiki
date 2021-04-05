@@ -11,6 +11,5 @@ En esta imagen se puede observar el proceso de publicar asesoría estudiante:  [
 En esta imagen se puede observar el proceso de aceptar solicitud de asesoría:  [Modelo de proceso - Aceptar Solicitud Asesoría](https://drive.google.com/file/d/1IR_Ls4I0xnKFPSalYoiXzfFZpuXz5z2_/view)
 
 
-
-
+En este enlace se pueden visualizar todos los procesos diseñados en la herramienta MIRO:
 [Business Process Model and Notation](https://drive.google.com/drive/u/0/folders/1KuN1Uf1yVKUODm_P1BaiqXntI96YFIR0)
