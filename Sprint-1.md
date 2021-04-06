@@ -23,4 +23,8 @@ En este enlace se podrán observar los diseños de los prototipos para las vista
    - [Gestionar categorías Tutor](https://drive.google.com/file/d/1OK9PeQvk6gqjKVZ9zZpb05tVxJ2brrgE/view)
    - [Agregar experiencia](https://drive.google.com/file/d/14aKXTivBQ9W0PAB-7Cx13LXmHOFjBKOK/view)
    - [Ver Perfil Tutor](https://drive.google.com/file/d/1BkEWFDaJ0vDeHIsWTYEXOMUYakyC1XVd/view)
+
+***
+Después de llevar a cabo la ejecución del primer sprint, se realizo la Reunión retrospectiva, la cual se evidencia en el siguiente archivo:
+* [Reunión Retrospectiva](https://docs.google.com/document/d/15m9XiFRoct63TWisr9lt8v5XA3UJvVjP/edit?rtpof=true)
   
