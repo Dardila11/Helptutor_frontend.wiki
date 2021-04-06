@@ -13,3 +13,14 @@ En este archivo se pueden observar las diferentes historias de usuario que se va
 En este archivo se pueden observar la división de tareas para cada historia de usuario, con su respectiva estimación.
 
    - [Sprint Backlog](https://docs.google.com/spreadsheets/d/1hyIb8zr36AKu70bQEXQkbINSUvl4xvY5/edit#gid=428635807)
+
+* __Prototipos__:
+En este enlace se podrán observar los diseños de los prototipos para las vistas que se abordan en este Sprint:
+
+   - [Registrar Tutor](https://drive.google.com/file/d/1vahPFkqLVyVgvmtm76J_uelw7SfzbZT3/view)
+   - [Gestionar servicios Tutor](https://drive.google.com/file/d/1BxgyFLUp30vCLbBv5SgqGy9ntKgi0w4U/view)
+   - [Editar Información Tutor](https://drive.google.com/file/d/1Ww3PNfrgZUpBasF18BquVtHuhOX2akaG/view)
+   - [Gestionar categorías Tutor](https://drive.google.com/file/d/1OK9PeQvk6gqjKVZ9zZpb05tVxJ2brrgE/view)
+   - [Agregar experiencia](https://drive.google.com/file/d/14aKXTivBQ9W0PAB-7Cx13LXmHOFjBKOK/view)
+   - [Ver Perfil Tutor](https://drive.google.com/file/d/1BkEWFDaJ0vDeHIsWTYEXOMUYakyC1XVd/view)
+  
