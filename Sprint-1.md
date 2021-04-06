@@ -12,4 +12,4 @@ En este archivo se pueden observar las diferentes historias de usuario que se va
 * Sprint Backlog:
 En este archivo se pueden observar la división de tareas para cada historia de usuario, con su respectiva estimación.
 
-[Sprint Backlog](https://docs.google.com/spreadsheets/d/1hyIb8zr36AKu70bQEXQkbINSUvl4xvY5/edit#gid=428635807)
+   - [Sprint Backlog](https://docs.google.com/spreadsheets/d/1hyIb8zr36AKu70bQEXQkbINSUvl4xvY5/edit#gid=428635807)
