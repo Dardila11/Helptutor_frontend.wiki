@@ -1,4 +1,4 @@
-## Analisis y diseño
+## Arquitectura del sistema
 
 En esta Sección se encuentran los diferentes diagramas que detallan más en profundidad las características del sistema a desarrollar:
 
